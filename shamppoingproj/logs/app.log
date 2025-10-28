@@ -1,0 +1,170 @@
+2025-10-28 00:05:14,169 | INFO | __main__ | MAIN: start. SAMPLE_TEXT=C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts | STOPWORDS=C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 00:05:14,169 | DEBUG | Indexer.invertedindex | InvertedIndex: initialize containers
+2025-10-28 00:05:14,169 | INFO | Indexer.invertedindex | InvertedIndex: building from folder C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts
+2025-10-28 00:05:14,169 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file1 (1).txt
+2025-10-28 00:05:14,185 | DEBUG | Run.file_run | FileRun: raw text length=306
+2025-10-28 00:05:16,821 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 00:05:16,837 | DEBUG | Run.file_run | FileRun: tokens after filtering=31
+2025-10-28 00:05:16,837 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file1 (1).txt
+2025-10-28 00:05:16,837 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file2 (1).txt
+2025-10-28 00:05:16,848 | DEBUG | Run.file_run | FileRun: raw text length=293
+2025-10-28 00:05:16,851 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 00:05:16,851 | DEBUG | Run.file_run | FileRun: tokens after filtering=35
+2025-10-28 00:05:16,851 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file2 (1).txt
+2025-10-28 00:05:16,851 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file3 (1).txt
+2025-10-28 00:05:16,861 | DEBUG | Run.file_run | FileRun: raw text length=308
+2025-10-28 00:05:16,864 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 00:05:16,864 | DEBUG | Run.file_run | FileRun: tokens after filtering=34
+2025-10-28 00:05:16,865 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file3 (1).txt
+2025-10-28 00:05:16,865 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file4 (1).txt
+2025-10-28 00:05:16,879 | DEBUG | Run.file_run | FileRun: raw text length=315
+2025-10-28 00:05:16,882 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 00:05:16,882 | DEBUG | Run.file_run | FileRun: tokens after filtering=38
+2025-10-28 00:05:16,882 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file4 (1).txt
+2025-10-28 00:05:16,882 | INFO | Indexer.invertedindex | InvertedIndex: done. files=4, postings_added=138, vocab=115
+2025-10-28 00:05:16,882 | INFO | optimizer.tfidf | TFIDF: corpus size N=4
+2025-10-28 00:05:16,883 | DEBUG | optimizer.tfidf | TFIDF: doc lengths computed for 4 docs
+2025-10-28 00:05:16,883 | INFO | optimizer.tfidf | TFIDF: built tfidf for 115 terms
+2025-10-28 00:05:16,883 | DEBUG | Search.search_engine | Search: raw query='learning'
+2025-10-28 00:05:16,883 | DEBUG | Run.txt_run | TextRun: raw query='learning'
+2025-10-28 00:05:16,883 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 00:05:16,884 | INFO | Run.txt_run | TextRun: processed query tokens=['learn']
+2025-10-28 00:05:16,884 | INFO | Search.search_engine | Search: processed tokens=['learn']
+2025-10-28 00:05:16,884 | INFO | Search.search_engine | Search: results=4, best_score=0.009711
+2025-10-28 00:05:16,884 | INFO | __main__ | MAIN: query='learning' -> 4 results
+2025-10-28 00:16:30,276 | INFO | __main__ | MAIN: start. SAMPLE_TEXT=C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts | STOPWORDS=C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 00:16:30,276 | DEBUG | Indexer.invertedindex | InvertedIndex: initialize containers
+2025-10-28 00:16:30,276 | INFO | Indexer.invertedindex | InvertedIndex: building from folder C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts
+2025-10-28 00:16:30,276 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file1 (1).txt
+2025-10-28 00:16:30,277 | DEBUG | Run.file_run | FileRun: raw text length=306
+2025-10-28 00:16:32,605 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 00:16:32,606 | DEBUG | Run.file_run | FileRun: tokens after filtering=31
+2025-10-28 00:16:32,606 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file1 (1).txt
+2025-10-28 00:16:32,606 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file2 (1).txt
+2025-10-28 00:16:32,606 | DEBUG | Run.file_run | FileRun: raw text length=293
+2025-10-28 00:16:32,609 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 00:16:32,609 | DEBUG | Run.file_run | FileRun: tokens after filtering=34
+2025-10-28 00:16:32,609 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file2 (1).txt
+2025-10-28 00:16:32,609 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file3 (1).txt
+2025-10-28 00:16:32,610 | DEBUG | Run.file_run | FileRun: raw text length=308
+2025-10-28 00:16:32,613 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 00:16:32,613 | DEBUG | Run.file_run | FileRun: tokens after filtering=33
+2025-10-28 00:16:32,613 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file3 (1).txt
+2025-10-28 00:16:32,613 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file4 (1).txt
+2025-10-28 00:16:32,613 | DEBUG | Run.file_run | FileRun: raw text length=315
+2025-10-28 00:16:32,615 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 00:16:32,615 | DEBUG | Run.file_run | FileRun: tokens after filtering=38
+2025-10-28 00:16:32,615 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file4 (1).txt
+2025-10-28 00:16:32,615 | INFO | Indexer.invertedindex | InvertedIndex: done. files=4, postings_added=136, vocab=115
+2025-10-28 00:16:32,615 | INFO | optimizer.tfidf | TFIDF: corpus size N=4
+2025-10-28 00:16:32,615 | DEBUG | optimizer.tfidf | TFIDF: doc lengths computed for 4 docs
+2025-10-28 00:16:32,615 | INFO | optimizer.tfidf | TFIDF: built tfidf for 115 terms
+2025-10-28 00:16:32,616 | DEBUG | Search.search_engine | Search: raw query='learning'
+2025-10-28 00:16:32,616 | DEBUG | Run.txt_run | TextRun: raw query='learning'
+2025-10-28 00:16:32,616 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 00:16:32,616 | INFO | Run.txt_run | TextRun: processed query tokens=['learn']
+2025-10-28 00:16:32,616 | INFO | Search.search_engine | Search: processed tokens=['learn']
+2025-10-28 00:16:32,616 | INFO | Search.search_engine | Search: results=4, best_score=0.009711
+2025-10-28 00:16:32,616 | INFO | __main__ | MAIN: query='learning' -> 4 results
+2025-10-28 13:47:32,743 | INFO | __main__ | MAIN: start. SAMPLE_TEXT=C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts | STOPWORDS=C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 13:47:32,743 | DEBUG | Indexer.invertedindex | InvertedIndex: initialize containers
+2025-10-28 13:47:32,743 | INFO | Indexer.invertedindex | InvertedIndex: building from folder C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts
+2025-10-28 13:47:32,745 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file1 (1).txt
+2025-10-28 13:47:32,753 | DEBUG | Run.file_run | FileRun: raw text length=306
+2025-10-28 13:47:34,960 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 13:47:34,981 | DEBUG | Run.file_run | FileRun: tokens after filtering=31
+2025-10-28 13:47:34,981 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file1 (1).txt
+2025-10-28 13:47:34,981 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file2 (1).txt
+2025-10-28 13:47:34,998 | DEBUG | Run.file_run | FileRun: raw text length=293
+2025-10-28 13:47:35,002 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 13:47:35,003 | DEBUG | Run.file_run | FileRun: tokens after filtering=34
+2025-10-28 13:47:35,003 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file2 (1).txt
+2025-10-28 13:47:35,003 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file3 (1).txt
+2025-10-28 13:47:35,020 | DEBUG | Run.file_run | FileRun: raw text length=308
+2025-10-28 13:47:35,023 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 13:47:35,023 | DEBUG | Run.file_run | FileRun: tokens after filtering=33
+2025-10-28 13:47:35,023 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file3 (1).txt
+2025-10-28 13:47:35,023 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file4 (1).txt
+2025-10-28 13:47:35,035 | DEBUG | Run.file_run | FileRun: raw text length=315
+2025-10-28 13:47:35,038 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 13:47:35,038 | DEBUG | Run.file_run | FileRun: tokens after filtering=38
+2025-10-28 13:47:35,038 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file4 (1).txt
+2025-10-28 13:47:35,038 | INFO | Indexer.invertedindex | InvertedIndex: done. files=4, postings_added=136, vocab=115
+2025-10-28 13:47:35,038 | DEBUG | optimizer.tfidf | TFIDF: corpus size N=4
+2025-10-28 13:47:35,038 | DEBUG | optimizer.tfidf | TFIDF: doc lengths computed for 4 docs
+2025-10-28 13:47:35,038 | INFO | optimizer.tfidf | TFIDF: built tfidf for 115 terms
+2025-10-28 13:47:35,038 | DEBUG | Search.search_engine | Search: raw query='learning'
+2025-10-28 13:47:35,038 | DEBUG | Run.txt_run | TextRun: raw query='learning'
+2025-10-28 13:47:35,039 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 13:47:35,039 | INFO | Run.txt_run | TextRun: processed query tokens=['learn']
+2025-10-28 13:47:35,039 | INFO | Search.search_engine | Search: processed tokens=['learn']
+2025-10-28 13:47:35,039 | INFO | Search.search_engine | Search: results=4, best_score=0.009711
+2025-10-28 13:47:35,039 | INFO | __main__ | MAIN: query='learning' -> 4 results
+2025-10-28 13:48:23,099 | INFO | __main__ | MAIN: start. SAMPLE_TEXT=C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts | STOPWORDS=C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 13:48:23,099 | DEBUG | Indexer.invertedindex | InvertedIndex: initialize containers
+2025-10-28 13:48:23,099 | INFO | Indexer.invertedindex | InvertedIndex: building from folder C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts
+2025-10-28 13:48:23,099 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file1 (1).txt
+2025-10-28 13:48:23,099 | DEBUG | Run.file_run | FileRun: raw text length=306
+2025-10-28 13:48:25,278 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 13:48:25,278 | DEBUG | Run.file_run | FileRun: tokens after filtering=31
+2025-10-28 13:48:25,278 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file1 (1).txt
+2025-10-28 13:48:25,278 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file2 (1).txt
+2025-10-28 13:48:25,279 | DEBUG | Run.file_run | FileRun: raw text length=293
+2025-10-28 13:48:25,281 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 13:48:25,281 | DEBUG | Run.file_run | FileRun: tokens after filtering=35
+2025-10-28 13:48:25,281 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file2 (1).txt
+2025-10-28 13:48:25,281 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file3 (1).txt
+2025-10-28 13:48:25,281 | DEBUG | Run.file_run | FileRun: raw text length=308
+2025-10-28 13:48:25,283 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 13:48:25,283 | DEBUG | Run.file_run | FileRun: tokens after filtering=34
+2025-10-28 13:48:25,283 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file3 (1).txt
+2025-10-28 13:48:25,283 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file4 (1).txt
+2025-10-28 13:48:25,284 | DEBUG | Run.file_run | FileRun: raw text length=315
+2025-10-28 13:48:25,285 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 13:48:25,286 | DEBUG | Run.file_run | FileRun: tokens after filtering=38
+2025-10-28 13:48:25,286 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file4 (1).txt
+2025-10-28 13:48:25,286 | INFO | Indexer.invertedindex | InvertedIndex: done. files=4, postings_added=138, vocab=115
+2025-10-28 13:48:25,286 | DEBUG | optimizer.tfidf | TFIDF: corpus size N=4
+2025-10-28 13:48:25,286 | DEBUG | optimizer.tfidf | TFIDF: doc lengths computed for 4 docs
+2025-10-28 13:48:25,286 | INFO | optimizer.tfidf | TFIDF: built tfidf for 115 terms
+2025-10-28 13:48:25,286 | DEBUG | Search.search_engine | Search: raw query='shesh'
+2025-10-28 13:48:25,286 | DEBUG | Run.txt_run | TextRun: raw query='shesh'
+2025-10-28 13:48:25,286 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 13:48:25,286 | INFO | Run.txt_run | TextRun: processed query tokens=['shesh']
+2025-10-28 13:48:25,286 | INFO | Search.search_engine | Search: processed tokens=['shesh']
+2025-10-28 13:48:25,286 | INFO | Search.search_engine | Search: results=4, best_score=0.000000
+2025-10-28 13:48:25,287 | INFO | __main__ | MAIN: query='shesh' -> 4 results
+2025-10-28 16:13:24,334 | INFO | __main__ | MAIN: start. SAMPLE_TEXT=C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts | STOPWORDS=C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 16:13:24,334 | DEBUG | Indexer.invertedindex | InvertedIndex: initialize containers
+2025-10-28 16:13:24,334 | INFO | Indexer.invertedindex | InvertedIndex: building from folder C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts
+2025-10-28 16:13:24,335 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file1 (1).txt
+2025-10-28 16:13:24,350 | DEBUG | Run.file_run | FileRun: raw text length=306
+2025-10-28 16:13:26,541 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 16:13:26,552 | DEBUG | Run.file_run | FileRun: tokens after filtering=31
+2025-10-28 16:13:26,553 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file1 (1).txt
+2025-10-28 16:13:26,553 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file2 (1).txt
+2025-10-28 16:13:26,564 | DEBUG | Run.file_run | FileRun: raw text length=293
+2025-10-28 16:13:26,567 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 16:13:26,567 | DEBUG | Run.file_run | FileRun: tokens after filtering=34
+2025-10-28 16:13:26,567 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file2 (1).txt
+2025-10-28 16:13:26,567 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file3 (1).txt
+2025-10-28 16:13:26,579 | DEBUG | Run.file_run | FileRun: raw text length=308
+2025-10-28 16:13:26,581 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 16:13:26,581 | DEBUG | Run.file_run | FileRun: tokens after filtering=33
+2025-10-28 16:13:26,581 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file3 (1).txt
+2025-10-28 16:13:26,581 | INFO | Run.file_run | FileRun: start processing file C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file4 (1).txt
+2025-10-28 16:13:26,596 | DEBUG | Run.file_run | FileRun: raw text length=315
+2025-10-28 16:13:26,598 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 16:13:26,599 | DEBUG | Run.file_run | FileRun: tokens after filtering=38
+2025-10-28 16:13:26,599 | INFO | Run.file_run | FileRun: finished C:\Users\USER\PycharmProjects\shamppoingproj\sample_texts\file4 (1).txt
+2025-10-28 16:13:26,599 | INFO | Indexer.invertedindex | InvertedIndex: done. files=4, postings_added=136, vocab=115
+2025-10-28 16:13:26,599 | DEBUG | optimizer.tfidf | TFIDF: corpus size N=4
+2025-10-28 16:13:26,599 | DEBUG | optimizer.tfidf | TFIDF: doc lengths computed for 4 docs
+2025-10-28 16:13:26,599 | INFO | optimizer.tfidf | TFIDF: built tfidf for 115 terms
+2025-10-28 16:13:26,599 | DEBUG | Search.search_engine | Search: raw query='learning'
+2025-10-28 16:13:26,599 | DEBUG | Run.txt_run | TextRun: raw query='learning'
+2025-10-28 16:13:26,599 | DEBUG | Filter.stopwords_filter | StopwordsFilter: loading stopwords from C:\Users\USER\PycharmProjects\shamppoingproj\stopwords.txt
+2025-10-28 16:13:26,599 | INFO | Run.txt_run | TextRun: processed query tokens=['learn']
+2025-10-28 16:13:26,600 | INFO | Search.search_engine | Search: processed tokens=['learn']
+2025-10-28 16:13:26,600 | INFO | Search.search_engine | Search: results=4, best_score=0.009711
+2025-10-28 16:13:26,600 | INFO | __main__ | MAIN: query='learning' -> 4 results
